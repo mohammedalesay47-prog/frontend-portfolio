@@ -6,7 +6,7 @@ This project showcases a frontend developer's skills, featured projects, technic
 
 ## 🌐 Live Demo
 
-Add your live demo link here:
+My live demo link here:
 
 
 https://mohammedalesay47-prog.github.io/frontend-portfolio/
